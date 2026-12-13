@@ -1,0 +1,25 @@
+:root { --paper:#F4F4F2; --card:#FFFFFF; --ink:#1B1C20; --ink-soft:rgba(27,28,32,.64); --rule:rgba(27,28,32,.12); --tag:#D3263A; --mint:#1E8A5E; --redwash:#FBE3E5; --greenwash:#DDF2E8; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"Hiragino Sans",sans-serif; font-size:17px; line-height:1.65; }
+.wrap { max-width:720px; margin:0 auto; padding:44px 18px 64px; }
+a { color:var(--ink); font-weight:600; text-underline-offset:3px; }
+.hero { display:flex; align-items:center; gap:18px; }
+.hero img { width:84px; height:84px; border-radius:19px; box-shadow:0 6px 18px rgba(0,0,0,.22); }
+.eyebrow { font-size:12px; font-weight:700; letter-spacing:1.6px; text-transform:uppercase; color:var(--tag); }
+h1 { font-size:38px; line-height:1.1; margin:4px 0 0; font-weight:800; letter-spacing:-.5px; }
+h2 { font-size:24px; margin:44px 0 10px; font-weight:800; }
+h3 { font-size:18px; margin:26px 0 6px; }
+.lead { font-size:19px; margin:22px 0 14px; }
+.badges { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 18px; }
+.badges span { font-size:13px; font-weight:600; background:var(--card); border:1px solid var(--rule); border-radius:999px; padding:4px 12px; }
+.jump { color:var(--ink-soft); }
+.card { background:var(--card); border:1px solid var(--rule); border-radius:14px; padding:16px 18px; box-shadow:0 3px 10px rgba(0,0,0,.05); }
+.label { margin:0; font-size:12px; letter-spacing:1.4px; text-transform:uppercase; color:var(--ink-soft); }
+.value { margin:4px 0 0; font-size:18px; }
+.steps li { margin-bottom:10px; }
+.faq p { margin:0 0 18px; }
+.updated { color:var(--ink-soft); font-size:14px; }
+.listing { font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN",sans-serif; line-height:1.9; }
+.r { background:var(--redwash); color:var(--tag); font-weight:700; padding:0 2px; border-radius:3px; }
+.g { background:var(--greenwash); color:var(--mint); font-weight:700; padding:0 2px; border-radius:3px; }
+footer { margin-top:56px; padding-top:18px; border-top:1px solid var(--rule); color:var(--ink-soft); font-size:14px; }
